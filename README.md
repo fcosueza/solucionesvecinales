@@ -194,7 +194,7 @@ Relevant scripts in this repository:
 - npm run db:seed -> prisma db seed
 
 ## TODO
-
+i
 - ~~Translate all code to English~~
 - Make the app responsive for small devices (high priority)
 - Refactor the reservation system to allow up to 3 reservations per user
@@ -204,3 +204,4 @@ Relevant scripts in this repository:
 - Add missing e2e tests
 - Refactor inline help to make it more helpful
 - Increase a11y
+- Add converstional agent to help users (need study)
