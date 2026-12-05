@@ -199,7 +199,7 @@ i
 - Make the app responsive for small devices (high priority)
 - Refactor the reservation system to allow up to 3 reservations per user
 - Refactor server functions (if needed)
-- Redesign some forms UI
+- Redesign interface and give it a new look
 - WebAdmin needs to be able to add elements
 - Add missing e2e tests
 - Refactor inline help to make it more helpful
